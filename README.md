@@ -19,3 +19,7 @@ Case order is sorted by ID, independent of worker order. JSON has a versioned sh
 `coverage_lines` selects entry-program lines to observe with the real 0.9.25 statement debugger. The report lists those reached and not reached. It is selected entry-file line coverage, not whole-project or branch coverage. The supplied fixture reaches lines 2, 4 and 8, and leaves line 6 untouched.
 
 The [CI configuration examples](ci-examples) are inert documentation until copied to a CI configuration path. The included receipts are from Linux, not from hosted CI, Windows, or Node.
+
+## License
+
+Code and documentation in this repository are licensed under the [MIT License](LICENSE).
