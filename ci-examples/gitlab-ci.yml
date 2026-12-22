@@ -1,0 +1,5 @@
+fixtures:
+  image: python:3.12
+  script:
+    - python -m pip install .
+    - tl-test examples/suite --jobs 2 --format json

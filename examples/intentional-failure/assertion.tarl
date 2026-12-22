@@ -1,0 +1,2 @@
+when action == "import" and target == "thirst::test" => ALLOW
+when true => DENY

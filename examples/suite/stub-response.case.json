@@ -1,0 +1,13 @@
+{
+  "id": "stub-response",
+  "program": "stub.thirsty",
+  "policy": "stub.tarl",
+  "expected_exit": 0,
+  "stdout": "4\n",
+  "fixture_files": {
+    "reply.json": "{\"status\":200,\"count\":4}"
+  },
+  "expected_files": {
+    "reply.json": "{\"status\":200,\"count\":4}"
+  }
+}

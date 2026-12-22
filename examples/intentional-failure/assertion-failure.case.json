@@ -1,0 +1,7 @@
+{
+  "id": "assertion-failure",
+  "program": "assertion.thirsty",
+  "policy": "assertion.tarl",
+  "expected_exit": 0,
+  "stdout": ""
+}

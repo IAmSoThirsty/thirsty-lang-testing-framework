@@ -1,0 +1,3 @@
+module denial_example: governed
+import "thirst::fs" as files
+files.write_file_atomic("keep.txt", "changed")

@@ -1,0 +1,168 @@
+[
+  {
+    "schema": "FLS-1",
+    "id": "TL-TESTINGFRAMEWORK-0001",
+    "repository": "IAmSoThirsty/thirsty-lang-testing-framework",
+    "owner": "Thirsty",
+    "title": "Native assertions and fixtures",
+    "contract": "Run guest assertions, local fixtures, simulated responses and allowed and denied operations.",
+    "source_refs": [
+      {
+        "kind": "release",
+        "ref": "TL0925-C1",
+        "locator": "FREEZE.json"
+      },
+      {
+        "kind": "source",
+        "ref": "clean-rebuild",
+        "locator": "verify.py"
+      }
+    ],
+    "acceptance": [
+      {
+        "case_id": "PROD.TEST.ASSERT",
+        "expected": "Guest assertions run on the pinned release.",
+        "mode": "offline"
+      },
+      {
+        "case_id": "PROD.TEST.STUB",
+        "expected": "Guest reads an exact scoped fixture without a network call.",
+        "mode": "offline"
+      },
+      {
+        "case_id": "PROD.TEST.DENIAL",
+        "expected": "A denied write leaves the prior fixture unchanged.",
+        "mode": "offline"
+      }
+    ],
+    "status": "VERIFIED",
+    "platform_gates": [
+      {
+        "profile": "linux-reference-wheel",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/wheel-linux.txt"
+      },
+      {
+        "profile": "linux-reference-source-tag",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/source-tag-linux.txt"
+      }
+    ],
+    "evidence_refs": [
+      "evidence/wheel-linux.txt",
+      "evidence/source-tag-linux.txt"
+    ],
+    "retirement": null
+  },
+  {
+    "schema": "FLS-1",
+    "id": "TL-TESTINGFRAMEWORK-0002",
+    "repository": "IAmSoThirsty/thirsty-lang-testing-framework",
+    "owner": "Thirsty",
+    "title": "Deterministic execution and reports",
+    "contract": "Discover and isolate cases, serialize deterministic results, and distinguish pass, fail, timeout and invalid configuration.",
+    "source_refs": [
+      {
+        "kind": "release",
+        "ref": "TL0925-C1",
+        "locator": "FREEZE.json"
+      },
+      {
+        "kind": "source",
+        "ref": "clean-rebuild",
+        "locator": "verify.py"
+      }
+    ],
+    "acceptance": [
+      {
+        "case_id": "PROD.TEST.PARALLEL",
+        "expected": "Serial and parallel fixture output match exactly.",
+        "mode": "offline"
+      },
+      {
+        "case_id": "PROD.TEST.FAIL",
+        "expected": "Unexpected assertion result makes the runner exit 1.",
+        "mode": "offline"
+      },
+      {
+        "case_id": "PROD.TEST.TIMEOUT",
+        "expected": "A timed-out fixture makes the runner exit 124.",
+        "mode": "offline"
+      },
+      {
+        "case_id": "PROD.TEST.CONFIG",
+        "expected": "Invalid config and parent path each exit 2.",
+        "mode": "offline"
+      }
+    ],
+    "status": "VERIFIED",
+    "platform_gates": [
+      {
+        "profile": "linux-reference-wheel",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/wheel-linux.txt"
+      },
+      {
+        "profile": "linux-reference-source-tag",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/source-tag-linux.txt"
+      }
+    ],
+    "evidence_refs": [
+      "evidence/wheel-linux.txt",
+      "evidence/source-tag-linux.txt"
+    ],
+    "retirement": null
+  },
+  {
+    "schema": "FLS-1",
+    "id": "TL-TESTINGFRAMEWORK-0003",
+    "repository": "IAmSoThirsty/thirsty-lang-testing-framework",
+    "owner": "Thirsty",
+    "title": "Selected source-line coverage",
+    "contract": "Report reached and not reached entry-program lines from the 0.9.25 statement debugger.",
+    "source_refs": [
+      {
+        "kind": "release",
+        "ref": "TL0925-C1",
+        "locator": "FREEZE.json"
+      },
+      {
+        "kind": "source",
+        "ref": "clean-rebuild",
+        "locator": "verify.py"
+      }
+    ],
+    "acceptance": [
+      {
+        "case_id": "PROD.TEST.COVERAGE",
+        "expected": "Selected executed lines are 2, 4, 8, and unexecuted line is 6.",
+        "mode": "offline"
+      }
+    ],
+    "status": "VERIFIED",
+    "platform_gates": [
+      {
+        "profile": "linux-reference-wheel",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/wheel-linux.txt"
+      },
+      {
+        "profile": "linux-reference-source-tag",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/source-tag-linux.txt"
+      }
+    ],
+    "evidence_refs": [
+      "evidence/wheel-linux.txt",
+      "evidence/source-tag-linux.txt"
+    ],
+    "retirement": null
+  }
+]

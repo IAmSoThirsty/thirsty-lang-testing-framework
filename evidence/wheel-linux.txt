@@ -1,0 +1,10 @@
+PASS deterministic discovery and serial/parallel JSON
+PASS native guest assertions
+PASS local stub response
+PASS denied write leaves fixture unchanged
+PASS real selected-line coverage reports taken and untaken lines
+PASS unexpected assertion failure exits 1
+PASS timeout exits 124
+PASS invalid runner configuration exits 2
+PASS out-of-fixture program path is rejected
+9/9 integration checks passed

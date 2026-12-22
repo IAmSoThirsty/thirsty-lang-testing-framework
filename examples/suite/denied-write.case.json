@@ -1,0 +1,14 @@
+{
+  "id": "denied-write",
+  "program": "denied.thirsty",
+  "policy": "import-only.tarl",
+  "expected_exit": 2,
+  "stdout": "",
+  "stderr_contains": "governance denied",
+  "fixture_files": {
+    "keep.txt": "original"
+  },
+  "expected_files": {
+    "keep.txt": "original"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "id": "native-assertions",
+  "program": "assertions.thirsty",
+  "policy": "assertions.tarl",
+  "expected_exit": 0,
+  "stdout": "    ✓ price\n"
+}

@@ -1,0 +1,8 @@
+module coverage_example: governed
+drink benchmark = 6
+thirsty (benchmark > 5) {
+    drink selected = 1
+} hydrated {
+    drink skipped = 0
+}
+pour benchmark

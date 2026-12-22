@@ -1,0 +1,7 @@
+{
+  "id": "process-timeout",
+  "program": "loop.thirsty",
+  "expected_exit": 0,
+  "stdout": "",
+  "timeout_seconds": 0.1
+}

@@ -1,0 +1,8 @@
+module stub_example: governed
+import "thirst::fs" as files
+import "thirst::json" as json
+import "thirst::test" as test
+drink reply = json.parse(files.read_file("reply.json", 1024))
+test.assert_eq(reply.status, 200)
+test.assert_eq(reply.count, 4)
+pour reply.count

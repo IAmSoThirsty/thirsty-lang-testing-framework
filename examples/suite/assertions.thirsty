@@ -1,0 +1,8 @@
+module assertion_example: governed
+import "thirst::test" as test
+
+glass price(qty, cents) { return qty * cents }
+test.assert_eq(price(3, 125), 375)
+test.assert_ne(price(2, 125), 375)
+test.assert_true(price(1, 1) > 0)
+test.it("price")

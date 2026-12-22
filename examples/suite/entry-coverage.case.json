@@ -1,0 +1,13 @@
+{
+  "id": "entry-coverage",
+  "program": "coverage.thirsty",
+  "policy": "stdout.tarl",
+  "expected_exit": 0,
+  "stdout": "6\n",
+  "coverage_lines": [
+    2,
+    4,
+    6,
+    8
+  ]
+}

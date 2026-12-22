@@ -1,0 +1,3 @@
+when action == "import" and target == "thirst::test" => ALLOW
+when action == "write" and target == "thirst::test.it:price" => ALLOW
+when true => DENY

@@ -1,0 +1,5 @@
+module timeout_example: governed
+drink mut visits = 0
+refill (visits >= 0) {
+    visits = visits + 1
+}
